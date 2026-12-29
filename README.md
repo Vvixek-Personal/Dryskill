@@ -1,4 +1,4 @@
-# dryskill
+# Dryskill
 
 **Review an AI-agent skill's action plan before you install it.**
 
