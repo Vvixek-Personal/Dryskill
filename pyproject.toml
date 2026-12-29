@@ -1,0 +1,64 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dryskill"
+version = "1.0.0"
+description = "Offline static analysis for AI-agent skills: extract action plans and flag risks before installation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Vivek Singh" }]
+keywords = [
+  "agent-skills",
+  "claude-code",
+  "codex",
+  "cursor",
+  "llm",
+  "security",
+  "static-analysis",
+  "cli",
+  "skill",
+  "SKILL.md",
+  "supply-chain",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/Vvixek-Personal/dryskill"
+Issues = "https://github.com/Vvixek-Personal/dryskill/issues"
+Changelog = "https://github.com/Vvixek-Personal/dryskill/blob/main/CHANGELOG.md"
+
+[project.scripts]
+dryskill = "dryskill.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dryskill"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

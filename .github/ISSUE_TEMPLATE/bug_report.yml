@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem in dryskill.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please remove secrets and private data from all examples before submitting."
+  - type: input
+    id: version
+    attributes:
+      label: dryskill version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and expected behavior
+      description: What did you run, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the relevant output or traceback.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Add a small sanitized SKILL.md sample if possible.
+    validations:
+      required: false

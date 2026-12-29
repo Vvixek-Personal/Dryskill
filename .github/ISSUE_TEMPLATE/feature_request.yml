@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest an improvement to dryskill.
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What is difficult or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example input or workflow
+      description: Provide a short example if one helps explain the request.
+    validations:
+      required: false
